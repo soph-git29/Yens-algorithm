@@ -39,7 +39,7 @@ Yen's algorithm finds up to k shortest loopless (simple) paths between a source 
 
 It uses Dijkstra's algorithm to find shortest paths and generates alternative paths by:
 - splitting an accepted path into root and spur paths;
-- temporarily removing selected edges and vertices;
+- temporarily banning selected edges and vertices;
 - finding alternative spur paths;
 - combining root and spur paths;
 - selecting the shortest candidate.
